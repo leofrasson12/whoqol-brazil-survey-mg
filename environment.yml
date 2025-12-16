@@ -1,0 +1,14 @@
+name: whoqol-brazil-survey
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - statsmodels
+  - scikit-learn
+  - openpyxl
+  - jupyter
+  - ipykernel

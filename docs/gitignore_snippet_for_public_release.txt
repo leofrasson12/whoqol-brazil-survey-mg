@@ -1,0 +1,11 @@
+# Dados privados (NÃO versionar)
+data_private/
+*.PRIVATE*
+anon_id_map_PRIVATE_DO_NOT_COMMIT.csv
+
+# Salt local para pseudonimização
+.anon_salt
+
+# Outputs locais
+outputs_public/
+outputs_final_*/
