@@ -75,11 +75,11 @@ python scripts/01_anonymize_public_release.py
 ## Ética em pesquisa (contexto)
 O projeto segue a **Resolução CNS 466/2012** e prevê participação voluntária com **TCLE/TALE**, com submissão ao Comitê de Ética e Pesquisa da Universidade do Estado de Minas Gerais (UEMG), conforme descrito no projeto de pesquisa.
 
-## Autores (ordem de autoria)
+## Autores
 1. Marcela T. G. Aparecido  
 2. Gabriel H. P. Vieira  
-3. Leonardo Frasson Reis  
-4. João V. V. Simão  
+3. João V. V. Simão  
+4. Leonardo Frasson Reis  
 5. Policarpo G. da Silva  
 
 > Observação: a ordem acima segue a convenção acordada entre os autores para este repositório e manuscrito.
